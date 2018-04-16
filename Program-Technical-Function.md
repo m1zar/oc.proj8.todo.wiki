@@ -27,3 +27,6 @@ It has two simple entry points:
 
 The overall program flow is show below.
 
+![Systemic Overview](https://github.com/m1zar/oc.proj8.todo/blob/master/documentation/images/2.png)
+
+The Controller link the View to the Model and the Model updates to the View.
