@@ -7,7 +7,6 @@ All, Active or Completed. The Todos' are saved locally to the browser, and will 
 may also double-click a Todo to modify it. The page is clean and simple, and there is no advertising to slow it down, so 
 page response is fast.
 
-
 ## Features
 
     • Super east to set up
