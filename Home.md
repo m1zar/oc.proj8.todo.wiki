@@ -5,3 +5,4 @@ The aim of this documentation is to give an introduction to the Todos web applic
 
 _The home page of our Todos site_
 
+Visit the site live here: <https://m1zar.github.io/oc.proj8.todo/>
